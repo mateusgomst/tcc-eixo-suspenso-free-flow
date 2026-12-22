@@ -4,7 +4,9 @@ Trabalho de Conclusão de Curso em **Ciência da Computação** na **PUC Goiás*
 
 **Título:** Contagem de Eixos e Detecção de Eixo Suspenso em Veículos de Carga em Sistemas Free Flow por Visão Computacional a Partir de Imagens de Pórtico
 
-![Caminhão de três eixos em um pórtico free flow, com o eixo traseiro marcado como suspenso e os outros dois como apoiados](img/exemplo-suspenso.jpg)
+![Caminhão de três eixos em um pórtico free flow, com o eixo traseiro em vermelho (suspenso), o do meio em verde (apoiado) e o da direção em azul](img/exemplo-suspenso.jpg)
+
+*Vermelho: eixo suspenso. Verde: eixo apoiado. Azul: eixo da direção, que não é suspenso.*
 
 ## O problema
 
@@ -27,11 +29,11 @@ Desenvolver e avaliar uma solução de visão computacional que identifique, nas
 
 ## Exemplos
 
-Passagens reais em um pórtico, com a marcação feita pelo sistema: verde para eixo apoiado, vermelho para eixo suspenso. São exemplos escolhidos para ilustrar o tema, não uma medida de acerto. Textos que identificam os veículos e o motorista foram cobertos.
+Passagens reais em um pórtico, com a marcação feita pelo sistema, nas mesmas cores da imagem acima. São exemplos escolhidos para ilustrar o tema, não uma medida de acerto. Textos que identificam os veículos e o motorista foram cobertos.
 
-| Três eixos, todos apoiados | Seis eixos, todos apoiados |
+| Três eixos, nenhum suspenso | Seis eixos, nenhum suspenso |
 |---|---|
-| ![Caminhão baú com três eixos apoiados](img/exemplo-bau.jpg) | ![Carreta prancha com seis eixos apoiados](img/exemplo-prancha.jpg) |
+| ![Caminhão baú com três eixos, nenhum suspenso](img/exemplo-bau.jpg) | ![Carreta prancha com seis eixos, nenhum suspenso](img/exemplo-prancha.jpg) |
 
 ## O que há neste repositório
 

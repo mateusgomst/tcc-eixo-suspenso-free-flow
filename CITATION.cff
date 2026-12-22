@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Se este trabalho for útil para você, cite-o assim."
+title: "Contagem de Eixos e Detecção de Eixo Suspenso em Veículos de Carga em Sistemas Free Flow por Visão Computacional a Partir de Imagens de Pórtico"
+authors:
+  - family-names: "Castro"
+    given-names: "Mateus Gomes Teixeira de"
+url: "https://github.com/mateusgomst/tcc-eixo-suspenso-free-flow"
+preferred-citation:
+  type: thesis
+  thesis-type: "Trabalho de Conclusão de Curso (Graduação em Ciência da Computação)"
+  title: "Contagem de Eixos e Detecção de Eixo Suspenso em Veículos de Carga em Sistemas Free Flow por Visão Computacional a Partir de Imagens de Pórtico"
+  authors:
+    - family-names: "Castro"
+      given-names: "Mateus Gomes Teixeira de"
+  institution:
+    name: "Pontifícia Universidade Católica de Goiás"
+  year: 2026
+  status: in-preparation
+  url: "https://github.com/mateusgomst/tcc-eixo-suspenso-free-flow"
